@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 1208826625
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 672f9d85081ddf5595d8a2992d79d0ba
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: af57576da81d5d3ce45807ac11234de6
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/DoggyTop.anim
+- Assets/Bottoming2.anim
+- Assets/Topping2.anim
+- Assets/DoggyBottom.anim
+Dependencies: []

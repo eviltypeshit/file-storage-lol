@@ -1,0 +1,13 @@
+ManifestFileVersion: 0
+CRC: 1294017678
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: skeletons
+      Dependencies: {}
+    Info_1:
+      Name: animations
+      Dependencies: {}
+    Info_2:
+      Name: soapytest
+      Dependencies: {}

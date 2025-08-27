@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+CRC: 2291466042
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 36864ebb31822855bcb5bbd93a7a3039
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 0e3b81047e5eddccd1e427e8d3a8c66c
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 20
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 108
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Lemurian.prefab
+- Assets/golem.prefab
+- Assets/ElderLemurian.prefab
+- Assets/Imp.prefab
+Dependencies: []
